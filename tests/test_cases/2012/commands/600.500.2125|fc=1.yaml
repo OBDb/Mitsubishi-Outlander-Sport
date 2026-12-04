@@ -7,6 +7,12 @@ test_cases:
     500100D612500C20DB8
     5002135F60196964E15
 - expected_values:
+    OSPORT_TP_RR: 30.2
+    OSPORT_TT_RR: 30
+  response: |-
+    500100D612500C20DB8
+    5002135F60197975001
+- expected_values:
     OSPORT_TP_RR: 30.4
     OSPORT_TT_RR: 30
   response: |-
@@ -18,12 +24,6 @@ test_cases:
   response: |-
     500100D612500C20DB8
     5002135F60199994E7F
-- expected_values:
-    OSPORT_TP_RR: 30.6
-    OSPORT_TT_RR: 30
-  response: |-
-    500100D612500C20DB8
-    5002135F60199995002
 - expected_values:
     OSPORT_TP_RR: 32
     OSPORT_TT_RR: 26
