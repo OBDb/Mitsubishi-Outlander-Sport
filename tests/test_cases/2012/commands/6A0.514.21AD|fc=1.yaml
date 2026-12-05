@@ -4,8 +4,8 @@ test_cases:
     OSPORT_ODO: 199936
   response: 5140561AD000D03
 - expected_values:
-    OSPORT_ODO: 206405
-  response: 5140561AD452603
+    OSPORT_ODO: 206656
+  response: 5140561AD402703
 - expected_values:
     OSPORT_ODO: 199271
   response: 5140561AD670A03
