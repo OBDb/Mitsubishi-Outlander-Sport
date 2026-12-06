@@ -43,6 +43,12 @@ test_cases:
     500100D612300C20DB9
     50021F383C193935115
 - expected_values:
+    OSPORT_TP_FL: 31.8
+    OSPORT_TT_FL: 47
+  response: |-
+    500100D612300C20DB9
+    50021F383C19F9F610A
+- expected_values:
     OSPORT_TP_FL: 34.4
     OSPORT_TT_FL: 45
   response: |-
