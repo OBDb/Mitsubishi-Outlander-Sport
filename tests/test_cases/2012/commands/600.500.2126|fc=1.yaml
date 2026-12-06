@@ -44,10 +44,10 @@ test_cases:
     50021F3A503A0A05629
 - expected_values:
     OSPORT_TP_FR: 30
-    OSPORT_TT_FR: 32
+    OSPORT_TT_FR: 29
   response: |-
     500100D612600C20DB9
-    50021F3A5C19696520C
+    50021F3A5C196964F08
 - expected_values:
     OSPORT_TP_FR: 35
     OSPORT_TT_FR: 44
