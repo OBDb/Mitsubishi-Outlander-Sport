@@ -1,11 +1,17 @@
 command_id: 600.500.2123|fc=1
 test_cases:
 - expected_values:
-    OSPORT_TP_FL: 28.8
-    OSPORT_TT_FL: 31
+    OSPORT_TP_FL: 28.6
+    OSPORT_TT_FL: 29
   response: |-
     500100D612300C20DB9
-    50021F383019090510A
+    50021F383018F8F4F38
+- expected_values:
+    OSPORT_TP_FL: 28.8
+    OSPORT_TT_FL: 29
+  response: |-
+    500100D612300C20DB9
+    50021F3830190904F68
 - expected_values:
     OSPORT_TP_FL: 29
     OSPORT_TT_FL: 28
@@ -24,12 +30,6 @@ test_cases:
   response: |-
     500100D612300C20DB9
     50021F383019494500D
-- expected_values:
-    OSPORT_TP_FL: 32
-    OSPORT_TT_FL: 27
-  response: |-
-    500100D612300C20DB9
-    50021F38301A0A04D28
 - expected_values:
     OSPORT_TP_FL: 32
     OSPORT_TT_FL: 40
