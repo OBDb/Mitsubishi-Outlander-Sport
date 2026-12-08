@@ -1,11 +1,11 @@
 command_id: 600.500.2125|fc=1
 test_cases:
 - expected_values:
-    OSPORT_TP_RR: 30
+    OSPORT_TP_RR: 29.6
     OSPORT_TT_RR: 28
   response: |-
     500100D612500C20DB8
-    5002135F60196964E15
+    5002135F60194944E0B
 - expected_values:
     OSPORT_TP_RR: 30.2
     OSPORT_TT_RR: 30

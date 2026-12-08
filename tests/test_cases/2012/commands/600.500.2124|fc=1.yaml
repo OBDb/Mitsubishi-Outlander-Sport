@@ -8,10 +8,16 @@ test_cases:
     50021F3AD018F8F4F19
 - expected_values:
     OSPORT_TP_RL: 28.8
-    OSPORT_TT_RL: 31
+    OSPORT_TT_RL: 29
   response: |-
     500100D612400C20DB9
-    50021F3AD01909051A6
+    50021F3AD0190904F43
+- expected_values:
+    OSPORT_TP_RL: 29
+    OSPORT_TT_RL: 30
+  response: |-
+    500100D612400C20DB9
+    50021F3AD019191500E
 - expected_values:
     OSPORT_TP_RL: 29
     OSPORT_TT_RL: 31
@@ -19,23 +25,11 @@ test_cases:
     500100D612400C20DB9
     50021F3AD01919151B0
 - expected_values:
-    OSPORT_TP_RL: 29.2
-    OSPORT_TT_RL: 30
-  response: |-
-    500100D612400C20DB9
-    50021F3AD019292500C
-- expected_values:
     OSPORT_TP_RL: 29.4
     OSPORT_TT_RL: 31
   response: |-
     500100D612400C20DB9
     50021F3AD019393513F
-- expected_values:
-    OSPORT_TP_RL: 32
-    OSPORT_TT_RL: 26
-  response: |-
-    500100D612400C20DB9
-    50021F3AD01A0A04C0B
 - expected_values:
     OSPORT_TP_RL: 35
     OSPORT_TT_RL: 47
