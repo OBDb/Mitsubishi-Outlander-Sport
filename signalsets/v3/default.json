@@ -232,7 +232,7 @@
   "signals": [
     {"id": "OSPORT_INPUT_VSS",          "path": "Transmission", "fmt": {"bix": 8,  "len": 16, "max": 32767.5,             "div": 2,             "unit": "rpm"     }, "name": "Input speed"},
     {"id": "OSPORT_OUTPUT_VSS",         "path": "Transmission", "fmt": {"bix": 24, "len": 16, "max": 32767.5,             "div": 2,             "unit": "rpm"     }, "name": "Output speed"},
-    {"id": "OSPORT_ATF_T",              "path": "Transmission", "fmt": {"bix": 40, "len": 8,  "max": 215,     "min": -40,           "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature"},
+    {"id": "OSPORT_ATF_T",              "path": "Transmission", "fmt": {"bix": 40, "len": 8,  "max": 215,     "min": -40,           "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"},
     {"id": "OSPORT_SLIP_AT_VSS_7E1_02", "path": "Transmission", "fmt": {"bix": 64, "len": 8,  "max": 204,     "min": -51,           "add": -51, "unit": "rpm"     }, "name": "Slip speed"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "fcm1": true, "cmd": {"21": "03"}, "freq": 0.25, "dbgfilter": { "to": 2010, "years": [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020], "from": 2022 },
