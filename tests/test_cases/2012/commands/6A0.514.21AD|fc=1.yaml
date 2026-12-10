@@ -7,8 +7,8 @@ test_cases:
     OSPORT_ODO: 199271
   response: 5140561AD670A03
 - expected_values:
-    OSPORT_ODO: 207294
-  response: 5140561ADBE2903
+    OSPORT_ODO: 207550
+  response: 5140561ADBE2A03
 - expected_values:
     OSPORT_ODO: 199935
   response: 5140561ADFF0C03
