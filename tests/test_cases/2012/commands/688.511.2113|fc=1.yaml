@@ -13,6 +13,10 @@ test_cases:
     OSPORT_AC_VSS: 0
   response: 511076113A402540000
 - expected_values:
+    OSPORT_AC_RPM: 495
+    OSPORT_AC_VSS: 0
+  response: 511076113A601EF0000
+- expected_values:
     OSPORT_AC_RPM: 2355
     OSPORT_AC_VSS: 250
   response: 511076113A8093339B2
@@ -28,10 +32,6 @@ test_cases:
     OSPORT_AC_RPM: 3326
     OSPORT_AC_VSS: 250
   response: 511076113C00CFE0E29
-- expected_values:
-    OSPORT_AC_RPM: 510
-    OSPORT_AC_VSS: 250
-  response: 511076113C801FE0123
 - expected_values:
     OSPORT_AC_RPM: 749
     OSPORT_AC_VSS: 0
