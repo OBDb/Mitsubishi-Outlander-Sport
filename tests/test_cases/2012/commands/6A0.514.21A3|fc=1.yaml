@@ -11,7 +11,7 @@ test_cases:
   response: 5140561A300047F
 - expected_values:
     OSPORT_FLI: 99
-  response: 5140561A3840073
+  response: 5140561A3820073
 - expected_values:
     OSPORT_FLI: 0
   response: 5140561A3B00410
