@@ -29,7 +29,7 @@ test_cases:
     OSPORT_TT_RL: 31
   response: |-
     500100D612400C20DB9
-    50021F3AD01919151B0
+    50021F3AD0191915120
 - expected_values:
     OSPORT_TP_RL: 35
     OSPORT_TT_RL: 47
