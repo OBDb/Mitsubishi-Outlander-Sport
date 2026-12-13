@@ -43,14 +43,14 @@ test_cases:
     500100D612400C20DB9
     50021F3AD0292924FE1
 - expected_values:
+    OSPORT_TP_RL: 36.4
+    OSPORT_TT_RL: 34
+  response: |-
+    500100D612400C20DB9
+    50021F3AD03B6B65479
+- expected_values:
     OSPORT_TP_RL: 28.6
     OSPORT_TT_RL: 27
   response: |-
     500100D612400C20DB9
     50021F3ADC18F8F4D85
-- expected_values:
-    OSPORT_TP_RL: 36
-    OSPORT_TT_RL: 32
-  response: |-
-    500100D612400C20DB9
-    50021F3ADC3B4B4525C
