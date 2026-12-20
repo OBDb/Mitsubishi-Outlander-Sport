@@ -32,10 +32,10 @@ test_cases:
     5002135F601A0A04C3B
 - expected_values:
     OSPORT_TP_RR: 35
-    OSPORT_TT_RR: 38
+    OSPORT_TT_RR: 37
   response: |-
     500100D612500C20DB8
-    5002135F601AFAF580B
+    5002135F601AFAF571C
 - expected_values:
     OSPORT_TP_RR: 35
     OSPORT_TT_RR: 46
