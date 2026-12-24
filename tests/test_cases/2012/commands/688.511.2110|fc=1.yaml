@@ -1,12 +1,12 @@
 command_id: 688.511.2110|fc=1
 test_cases:
 - expected_values:
-    OSPORT_AC_AIR_THERMO_SNS: -1
+    OSPORT_AC_AIR_THERMO_SNS: -1.25
     OSPORT_AC_ECT: 89
     OSPORT_AC_INTERIOR_T: -16
     OSPORT_AC_PRES: 0.85412
     OSPORT_AC_SOLAR_SNS: 0
-  response: 511076110003C420081
+  response: 511076110003B420081
 - expected_values:
     OSPORT_AC_AIR_THERMO_SNS: 3.75
     OSPORT_AC_ECT: 32
