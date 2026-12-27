@@ -5,6 +5,14 @@ test_cases:
     OSPORT_AC_VSS: 250
   response: 5110761139807962F37
 - expected_values:
+    OSPORT_AC_RPM: 2838
+    OSPORT_AC_VSS: 250
+  response: 511076113980B1644B6
+- expected_values:
+    OSPORT_AC_RPM: 3190
+    OSPORT_AC_VSS: 250
+  response: 511076113980C764413
+- expected_values:
     OSPORT_AC_RPM: 2226
     OSPORT_AC_VSS: 250
   response: 5110761139E08B236FF
@@ -13,25 +21,13 @@ test_cases:
     OSPORT_AC_VSS: 0
   response: 511076113A002890000
 - expected_values:
-    OSPORT_AC_RPM: 2743
-    OSPORT_AC_VSS: 250
-  response: 511076113A00AB73C08
-- expected_values:
-    OSPORT_AC_RPM: 495
+    OSPORT_AC_RPM: 0
     OSPORT_AC_VSS: 0
-  response: 511076113A601EF0000
-- expected_values:
-    OSPORT_AC_RPM: 1280
-    OSPORT_AC_VSS: 250
-  response: 511076113AC05001634
+  response: 511076113A800000000
 - expected_values:
     OSPORT_AC_RPM: 1023
     OSPORT_AC_VSS: 250
   response: 511076113B003FF0642
-- expected_values:
-    OSPORT_AC_RPM: 3326
-    OSPORT_AC_VSS: 250
-  response: 511076113C00CFE0E29
 - expected_values:
     OSPORT_AC_RPM: 749
     OSPORT_AC_VSS: 0
