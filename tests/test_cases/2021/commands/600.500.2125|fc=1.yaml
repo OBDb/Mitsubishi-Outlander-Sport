@@ -44,6 +44,12 @@ test_cases:
     50021E077C193934FFE
 - expected_values:
     OSPORT_TP_RR: 31.8
+    OSPORT_TT_RR: 18
+  response: |-
+    500100D612500C270A2
+    50021E077C19F9F4497
+- expected_values:
+    OSPORT_TP_RR: 31.8
     OSPORT_TT_RR: 43
   response: |-
     500100D612500C270A2
