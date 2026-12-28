@@ -31,6 +31,12 @@ test_cases:
     500100D612600C270A2
     50021E08301A0A0524A
 - expected_values:
+    OSPORT_TP_FR: 34
+    OSPORT_TT_FR: 24
+  response: |-
+    500100D612600C270A2
+    50021E08303AAAA4A2B
+- expected_values:
     OSPORT_TP_FR: 30.4
     OSPORT_TT_FR: 24
   response: |-
@@ -48,9 +54,3 @@ test_cases:
   response: |-
     500100D612600C270A2
     50021E083C19D9D5008
-- expected_values:
-    OSPORT_TP_FR: 32.6
-    OSPORT_TT_FR: 36
-  response: |-
-    500100D612600C270A2
-    50021E083C3A3A35655
