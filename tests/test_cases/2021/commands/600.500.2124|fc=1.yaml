@@ -32,10 +32,10 @@ test_cases:
     50021E047019F9F5407
 - expected_values:
     OSPORT_TP_RL: 32
-    OSPORT_TT_RL: 35
+    OSPORT_TT_RL: 16
   response: |-
     500100D612400C270A2
-    50021E04701A0A05510
+    50021E04701A0A04227
 - expected_values:
     OSPORT_TP_RL: 32
     OSPORT_TT_RL: 33
@@ -54,9 +54,3 @@ test_cases:
   response: |-
     500100D612400C270A2
     50021E047C199994FFF
-- expected_values:
-    OSPORT_TP_RL: 32
-    OSPORT_TT_RL: 15
-  response: |-
-    500100D612400C270A2
-    50021E047C1A0A0416B
