@@ -4,11 +4,11 @@ test_cases:
     OSPORT_ODO: 123392
   response: 5140561AD00E201
 - expected_values:
+    OSPORT_ODO: 127313
+  response: 5140561AD51F101
+- expected_values:
     OSPORT_ODO: 123375
   response: 5140561ADEFE101
-- expected_values:
-    OSPORT_ODO: 127222
-  response: 5140561ADF6F001
 - expected_values:
     OSPORT_ODO: 123391
   response: 5140561ADFFE101

@@ -26,6 +26,12 @@ test_cases:
     50021E047019B9B501D
 - expected_values:
     OSPORT_TP_RL: 31.8
+    OSPORT_TT_RL: 16
+  response: |-
+    500100D612400C270A2
+    50021E047019F9F4216
+- expected_values:
+    OSPORT_TP_RL: 31.8
     OSPORT_TT_RL: 34
   response: |-
     500100D612400C270A2
