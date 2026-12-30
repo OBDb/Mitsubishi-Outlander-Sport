@@ -1,21 +1,25 @@
 command_id: 688.511.2113|fc=1
 test_cases:
 - expected_values:
-    OSPORT_AC_RPM: 625
+    OSPORT_AC_RPM: 1198
+    OSPORT_AC_VSS: 250
+  response: 5110761135004AE17CA
+- expected_values:
+    OSPORT_AC_RPM: 639
     OSPORT_AC_VSS: 0
-  response: '5110761135E02710000'
+  response: 51107611352027F0000
+- expected_values:
+    OSPORT_AC_RPM: 1818
+    OSPORT_AC_VSS: 250
+  response: 5110761135A071A325D
+- expected_values:
+    OSPORT_AC_RPM: 1279
+    OSPORT_AC_VSS: 250
+  response: 5110761135E04FF0793
 - expected_values:
     OSPORT_AC_RPM: 1536
     OSPORT_AC_VSS: 250
   response: 511076113620600260A
-- expected_values:
-    OSPORT_AC_RPM: 2559
-    OSPORT_AC_VSS: 250
-  response: 5110761136409FF1D79
-- expected_values:
-    OSPORT_AC_RPM: 1832
-    OSPORT_AC_VSS: 250
-  response: 51107611366072832C7
 - expected_values:
     OSPORT_AC_RPM: 1235
     OSPORT_AC_VSS: 250

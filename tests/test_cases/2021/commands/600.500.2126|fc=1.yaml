@@ -23,7 +23,7 @@ test_cases:
     OSPORT_TT_FR: 9
   response: |-
     500100D612600C270A2
-    50021E083019F9F3B93
+    50021E083019F9F3B7A
 - expected_values:
     OSPORT_TP_FR: 31.8
     OSPORT_TT_FR: 33

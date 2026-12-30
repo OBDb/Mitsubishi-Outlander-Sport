@@ -2,14 +2,14 @@ command_id: 7E0.7E8.2102
 test_cases:
 - expected_values:
     OSPORT_BP: 0
-    OSPORT_MPI_ECT: 89
-    OSPORT_MPI_IAT: 10
-  response: '7E80761023281000000'
+    OSPORT_MPI_ECT: 90
+    OSPORT_MPI_IAT: 7
+  response: 7E80761022F82000000
 - expected_values:
     OSPORT_BP: 0
-    OSPORT_MPI_ECT: 24
-    OSPORT_MPI_IAT: 11
-  response: '7E80761023340000000'
+    OSPORT_MPI_ECT: 23
+    OSPORT_MPI_IAT: 10
+  response: 7E8076102323F000000
 - expected_values:
     OSPORT_BP: 0
     OSPORT_MPI_ECT: 99
