@@ -18,3 +18,9 @@ test_cases:
 - expected_values:
     RPM: 695.25
   response: 7E804410C0ADD
+- expected_values:
+    RPM: 835.75
+  response: 7E804410C0D0F
+- expected_values:
+    RPM: 1003.75
+  response: 7E804410C0FAF
