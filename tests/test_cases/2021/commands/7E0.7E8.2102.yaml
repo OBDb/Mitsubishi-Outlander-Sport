@@ -17,6 +17,6 @@ test_cases:
   response: 7E8076102538B000000
 - expected_values:
     OSPORT_BP: 0
-    OSPORT_MPI_ECT: 91
-    OSPORT_MPI_IAT: 53
-  response: 7E80761025D83000000
+    OSPORT_MPI_ECT: 90
+    OSPORT_MPI_IAT: 61
+  response: '7E80761026582000000'
